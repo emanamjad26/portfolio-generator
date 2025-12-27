@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Templates - Portfolio Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Portfolio Generator</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="templates.html" class="active">Templates</a></li>
+        <li><a href="form.html">Create Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="templates">
+    <h2>Select a Template</h2>
+    <div class="template-grid">
+      <div class="template" onclick="selectTemplate(1)">
+        <img src="images/template1.jpg" alt="Template 1">
+        <p>Elegant Blue</p>
+      </div>
+      <div class="template" onclick="selectTemplate(2)">
+        <img src="images/template2.jpg" alt="Template 2">
+        <p>Modern Dark</p>
+      </div>
+      <div class="template" onclick="selectTemplate(3)">
+        <img src="images/template3.jpg" alt="Template 3">
+        <p>Soft Pastel</p>
+      </div>
+      <div class="template" onclick="selectTemplate(4)">
+        <img src="images/template4.jpg" alt="Template 4">
+        <p>Classic White</p>
+      </div>
+      <div class="template" onclick="selectTemplate(5)">
+        <img src="images/template5.jpg" alt="Template 5">
+        <p>Gradient Glow</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Portfolio Generator | Iman Amjad</p>
+  </footer>
+</body>
+</html>
